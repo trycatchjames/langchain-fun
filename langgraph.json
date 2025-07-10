@@ -1,0 +1,7 @@
+{
+    "dependencies": ["./"],
+    "graphs": {
+      "kids-book-author": "./childrens_book.py:graph"
+    }
+  }
+  
